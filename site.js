@@ -42,3 +42,50 @@
   window.addEventListener('hashchange', resolveSection);
   resolveSection();
 })();
+
+(() => {
+  function track(path, title) {
+    window.goatcounter?.count?.({
+      path,
+      title,
+      event: true,
+      no_session: true
+    });
+  }
+
+  // Publications
+  document.querySelectorAll(
+    '.cites details, #publications .record'
+  ).forEach(paper => {
+    const link = paper.querySelector('a.url');
+    const name = paper.querySelector('.result strong') ||
+                 paper.querySelector('.papername, .name');
+
+    if (!name) return;
+    const title = name.textContent.trim();
+
+    // Open publication details
+    paper.querySelector('summary').addEventListener('click', () => {
+      if (!paper.open) {
+        track('paper-open-' + title, 'Open · ' + title);
+      }
+    });
+
+    // Click DOI or arXiv link
+    link?.addEventListener('click', () => {
+      track('paper-link-' + title, 'Link · ' + title);
+    });
+  });
+
+  // Google Scholar
+  document.querySelector('.contact a[href^="https://scholar.google."]')
+    ?.addEventListener('click', () =>
+      track('google-scholar', 'Google Scholar')
+    );
+
+  // Email
+  document.querySelector('.contact a[href^="mailto:"]')
+    ?.addEventListener('click', () =>
+      track('email-click', 'Email')
+    );
+})();
