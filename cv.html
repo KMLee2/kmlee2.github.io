@@ -1,0 +1,13 @@
+---
+layout: default
+view: cv
+permalink: /cv/
+title: Curriculum Vitae
+description: Kyungmin Lee’s research appointments, education, experience, awards, publications, talks and posters.
+---
+{% assign person = site.data.profile %}
+<section id="cv" aria-label="Curriculum Vitae">
+  {% include cv.html %}
+  {% include publications.html %}
+  {% include talks.html %}
+</section>

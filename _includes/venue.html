@@ -1,0 +1,5 @@
+{%- if include.paper.venue -%}
+  {{- include.paper.venue | escape -}}
+{%- else -%}
+  {{ include.paper.journal | escape }} {{ include.paper.volume | escape }}, {{ include.paper.pages | escape }}
+{%- endif -%}

@@ -1,0 +1,30 @@
+  <div class="cvhead">
+    <h1>Curriculum Vitae</h1>
+    <p class="owner">{{ person.name | escape }} <span lang="ko">({{ person.name_ko | escape }})</span></p>
+  </div>
+  {% for group in site.data.cv %}
+  <section class="cvgroup{% if group.compact %} shortlist{% endif %}">
+    <h2>{{ group.heading | escape }}{% if group.place %} <span class="place">{{ group.place | escape }}</span>{% endif %}</h2>
+    {% for item in group.entries %}
+    {%- capture when -%}
+      {%- if item.datetime -%}
+        <time class="when" datetime="{{ item.datetime }}">{{ item.date | escape }}</time>
+      {%- else -%}
+        <div class="when">{{ item.date | escape }}</div>
+      {%- endif -%}
+    {%- endcapture -%}
+    {% if group.compact %}
+    <div class="entry">{{ when }}<div><b>{{ item.title | escape }}</b>{% if item.note %}<span class="note"><span class="separator">·</span>{{ item.note | escape }}</span>{% endif %}</div></div>
+    {% else %}
+    <div class="entry">
+      {{ when }}
+      <div><h3>{{ item.title | escape }}</h3>
+        {%- for note in item.notes -%}
+        <p>{{ note | escape }}{% if forloop.last and item.link %}<span class="separator">·</span><a class="ref-link" href="{{ item.link.url | escape }}">{{ item.link.label | escape }}</a>{% endif %}</p>
+        {%- endfor -%}
+      </div>
+    </div>
+    {% endif %}
+    {% endfor %}
+  </section>
+  {% endfor %}

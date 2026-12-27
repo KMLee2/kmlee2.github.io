@@ -1,0 +1,51 @@
+{% assign person = site.data.profile -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ person.name | escape }} ({{ person.name_ko | escape }}) | {{ page.title | escape }}</title>
+  <meta name="author" content="{{ person.name | escape }}">
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ person.name | escape }} | {{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ person.name | jsonify }},
+    "alternateName": {{ person.name_ko | jsonify }},
+    "jobTitle": {{ person.position | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "affiliation": {"@type": "CollegeOrUniversity", "name": {{ person.university | jsonify }}},
+    "sameAs": [{{ person.orcid | jsonify }}, {{ person.scholar | jsonify }}]
+  }
+  </script>
+  <script>
+    try {
+      const color = localStorage.getItem('kyungmin-appearance');
+      if (color === 'dark' || color === 'light') document.documentElement.style.colorScheme = color;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <script defer src="{{ '/site.js' | relative_url }}"></script>
+</head>
+<body>
+<div id="site" class="site-{{ page.view }}">
+  <div class="km-page">
+    {% include header.html %}
+    <div class="columns{% if page.view == 'cv' %} cv-only{% endif %}">
+      {% if page.view == 'home' %}{% include sidebar.html %}{% endif %}
+      <main>{{ content }}</main>
+    </div>
+  </div>
+</div>
+<!-- Lucide icons 0.468.0
+{% include icons/license.txt %}
+-->
+</body>
+</html>

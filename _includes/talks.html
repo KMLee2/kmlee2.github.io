@@ -1,0 +1,17 @@
+<details class="cvfold index" id="talks">
+  <summary>
+    <h2>Talks &amp; Posters</h2>
+    <span class="more">{{ site.data.talks | size }} selected{% include icons/chevron-down.svg %}</span>
+  </summary>
+  <div class="meetings">
+    {% for talk in site.data.talks %}
+      <div class="meeting">
+        <time datetime="{{ talk.year }}">{{ talk.year }}</time>
+        <div>
+          <span class="name">{{ talk.title | escape }}</span>
+          <span class="venue">{{ talk.event | escape }}</span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</details>

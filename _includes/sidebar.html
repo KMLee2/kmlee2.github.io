@@ -1,0 +1,13 @@
+<aside class="who" aria-label="Profile and contact">
+  <div class="portrait"><span><img src="{{ person.photo | relative_url }}" alt="{{ person.name | escape }}"></span></div>
+  <div>
+    <div class="smallname">{{ person.name | escape }} <span lang="ko">({{ person.name_ko | escape }})</span></div>
+    <p class="role"><b>{{ person.appointment | escape }}</b>{{ person.university | escape }}</p>
+    <div class="where">{% include icons/map-pin.svg %}{{ person.location | escape }}</div>
+  </div>
+  <div class="contact">
+    <a href="mailto:{{ person.email | escape }}">{% include icons/mail.svg %}Email</a>
+    <a href="{{ person.scholar | escape }}" target="_blank" rel="noopener noreferrer">{% include icons/graduation-cap.svg %}Google Scholar</a>
+    <a href="{{ person.orcid | escape }}" target="_blank" rel="me noopener noreferrer">{% include icons/circle-user-round.svg %}ORCID</a>
+  </div>
+</aside>

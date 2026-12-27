@@ -1,0 +1,16 @@
+url: "https://kmlee2.github.io"
+baseurl: ""
+theme: null
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+# This site uses fields.yml instead of the previous project collection.
+exclude:
+  - _research
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

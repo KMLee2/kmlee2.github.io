@@ -1,0 +1,12 @@
+{% assign citation = include.paper %}
+{% assign scholar = site.data.profile.name | escape %}
+{% capture bold_name %}<b>{{ scholar }}</b>{% endcapture %}
+{% assign url = citation.url %}
+{% if citation.doi %}{% assign url = citation.doi | prepend: 'https://doi.org/' %}{% endif %}
+<div class="result">
+  {% if include.full %}<strong>{{ citation.title | escape }}</strong>{% endif %}
+  <div>{{ citation.authors | escape | replace: scholar, bold_name }}</div>
+  {% if citation.authors contains '*' %}<small>* Equal contribution.</small>{% endif %}
+  {% if include.full %}<div>{% include venue.html paper=citation %} ({{ citation.year }})</div>{% endif %}
+  {% if url %}<a class="url" href="{{ url | escape }}" target="_blank" rel="noopener noreferrer">{{ url | escape }}</a>{% endif %}
+</div>

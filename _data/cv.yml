@@ -1,0 +1,78 @@
+- heading: Research Appointment
+  entries:
+  - date: Sep 2026 – Present
+    title: Postdoctoral Fellow, NextQuantum
+    notes:
+    - Hybrid Quantum Computing Center, Seoul National University
+
+- heading: Education
+  place: Seoul National University
+  entries:
+  - date: Aug 2026
+    datetime: '2026-08'
+    title: Ph.D. in Computer Science and Engineering
+    notes:
+    - Advised by Prof. Taehyun Kim
+    link:
+      label: Doctoral dissertation
+      url: '#dissertation'
+  - date: Aug 2023
+    datetime: '2023-08'
+    title: M.S. in Computer Science and Engineering
+    notes:
+    - Thesis on quantum machine learning models based on parameterized circuits
+  - date: Aug 2021
+    datetime: '2021-08'
+    title: B.S. in Physics Education and Electrical and Computer Engineering
+    notes:
+    - Double major · Summa cum laude · Ranked first in the department
+
+- heading: Research Experience
+  place: Seoul National University
+  entries:
+  - date: Sep 2021 – Present
+    title: Quantum Information and Quantum Computing Lab
+    notes:
+    - Advised by Prof. Taehyun Kim
+    - Trapped-ion quantum networks, quantum frequency conversion, quantum simulation, and quantum machine learning
+  - date: Jul 2020 – Jul 2022
+    title: Research Intern, Data Science Lab
+    notes:
+    - Causal structure learning with quantum circuits · Prof. Junghyo Jo
+  - date: Jul 2020 – Dec 2020
+    title: Undergraduate Intern, Intelligent Wave Systems Lab
+    notes:
+    - Nonlinear dynamics of coupled resonators · Prof. Sunkyu Yu
+
+- heading: Honors & Awards
+  compact: true
+  entries:
+  - date: '2026'
+    datetime: '2026'
+    title: Outstanding Thesis Award
+    note: Computer Science and Engineering, SNU
+  - date: '2022'
+    datetime: '2022'
+    title: Director of IITP Award
+    note: ICT Challenge
+  - date: '2022'
+    datetime: '2022'
+    title: Top Prize, Quantum Hackathon Korea
+    note: Minister of Science and ICT Award
+  - date: '2022'
+    datetime: '2022'
+    title: Top Prize, Qiskit Hackathon Korea
+
+- heading: Fellowships & Scholarships
+  compact: true
+  entries:
+  - date: Dec 2026
+    datetime: '2026-12'
+    title: NextQuantum Fellowship
+    note: Seoul National University
+  - date: Fall 2025
+    title: Fellowship for Outstanding Research Talent
+    note: BK21 FOUR
+  - date: 2021 – 2025
+    title: Brain Korea 21 Scholarship
+    note: Five semesters

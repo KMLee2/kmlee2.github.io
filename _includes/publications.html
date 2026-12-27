@@ -1,0 +1,29 @@
+<details class="cvfold index" id="publications">
+  <summary>
+    <h2>Publications</h2>
+    <span class="more">{{ site.data.publications | size }} entries{% include icons/chevron-down.svg %}</span>
+  </summary>
+  {% assign types = 'preprint|article|dissertation' | split: '|' %}
+  {% assign labels = 'Preprints|Journal articles|Doctoral dissertation' | split: '|' %}
+  {% for type in types %}
+    {% assign papers = site.data.publications | where: "type", type %}
+    {% if papers.size > 0 %}
+      <h3>{{ labels[forloop.index0] }}</h3>
+      <div class="papers">
+        {% for paper in papers %}
+          <details class="record"{% if type == 'dissertation' %} id="dissertation"{% endif %}>
+            <summary class="pub-row">
+              <time datetime="{{ paper.year }}">{{ paper.year }}</time>
+              <span>
+                <span class="name">{{ paper.title | escape }}</span>
+                <span class="venue" data-year="{{ paper.year }}">{% include venue.html paper=paper %}</span>
+              </span>
+              <span class="plus" aria-hidden="true"></span>
+            </summary>
+            {% include publication-details.html paper=paper %}
+          </details>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endfor %}
+</details>

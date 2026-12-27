@@ -1,0 +1,103 @@
+- type: preprint
+  title: Observation of a topological defect state in the quantum Rabi model
+  authors: Kyungmin Lee*, Jiyong Kang*, Sunkyu Yu, Jaehun You, Wonhyeong Choi, Taehyun Kim.
+  venue: arXiv:2609.34389 · Preprint
+  year: '2026'
+  url: https://arxiv.org/abs/2609.34389
+  field: simulation
+  home_order: 1
+
+- type: preprint
+  title: A rigorous hybridization of variational quantum eigensolver with classical neural network
+  authors: Minwoo Kim, Kyoung Keun Park, Kyungmin Lee, Jeongho Bang, Taehyun Kim.
+  venue: arXiv:2602.17295 · Preprint
+  year: '2026'
+  url: https://arxiv.org/abs/2602.17295
+  field: algorithms
+  home_order: 3
+
+- type: preprint
+  title: Multimode phonon-number measurement and single-shot superparity measurement using dispersive shifts in a trapped ion
+  authors: Wonhyeong Choi*, Jiyong Kang*, Kyunghye Kim, Jaehun You, Kyungmin Lee, Taehyun Kim.
+  venue: arXiv:2601.04591 · Preprint
+  year: '2026'
+  doi: 10.48550/arXiv.2601.04591
+  field: simulation
+  home_order: 3
+
+- type: article
+  title: Phase-space topology in a single-atom synthetic dimension
+  authors: Kyungmin Lee, Sunkyu Yu, Jiyong Kang, Seungwoo Yu, Wonhyeong Choi, Daun Chung, Sumin Park, Taehyun Kim.
+  journal: Phys. Rev. A
+  volume: '113'
+  pages: L010401
+  year: '2026'
+  doi: 10.1103/xgym-bqy5
+  field: simulation
+  home_order: 2
+
+- type: article
+  title: Radio-frequency pseudonull induced by light in an ion trap
+  authors: Daun Chung, Yonghwan Cha, Hosung Shon, Jeonghyun Park, Woojun Lee, Kyungmin Lee, Beomgeun Cho, Kwangyeul Choi, Chiyoon Kim, Seungwoo Yu, Suhan Kim, Uihwan Jeong, Jiyong Kang, Jaehun You, Taehyun Kim.
+  journal: Phys. Rev. A
+  volume: '112'
+  pages: '013115'
+  year: '2025'
+  doi: 10.1103/3dsq-47n7
+  field: hardware
+  home_order: 1
+
+- type: article
+  title: Efficient quantum frequency conversion of ultra-violet single photons from a trapped ytterbium ion
+  authors: Seungwoo Yu*, Kyungmin Lee*, Sumin Park, Kyunghye Kim, Junhong Goo, Jeonghyun Park, Taehyun Kim.
+  journal: Appl. Phys. Lett.
+  volume: '126'
+  pages: 084001
+  year: '2025'
+  doi: 10.1063/5.0241469
+  field: networks
+  home_order: 2
+
+- type: article
+  title: A silicon-based ion trap chip protected from semiconductor charging
+  authors: Daun Chung*, Kwangyeul Choi*, Woojun Lee, Chiyoon Kim, Hosung Shon, Jeonghyun Park, Beomgeun Cho, Kyungmin Lee, Suhan Kim, Seungwoo Yoo, Uihwan Jung, Changhyun Jung, Jiyong Kang, Kyunghye Kim, Roberts Berkis, Tracy Northup, Dong-Il Dan Cho, Taehyun Kim.
+  journal: Quantum Sci. Technol.
+  volume: '10'
+  pages: '035014'
+  year: '2025'
+  doi: 10.1088/2058-9565/add04c
+  field: hardware
+  home_order: 2
+
+- type: article
+  title: Interpreting variational quantum models with active paths in parameterized quantum circuits
+  authors: Kyungmin Lee, Hyungjun Jeon, Dongkyu Lee, Bongsang Kim, Jeongho Bang, Taehyun Kim.
+  journal: 'Mach. Learn.: Sci. Technol.'
+  volume: '5'
+  pages: '025067'
+  year: '2024'
+  doi: 10.1088/2632-2153/ad5412
+  field: algorithms
+  home_order: 1
+
+- type: article
+  title: Optimal qubit mapping search for encoding classical data into matrix product state representation with minimal loss
+  authors: Hyeongjun Jeon, Kyungmin Lee, Dongkyu Lee, Bongsang Kim, Taehyun Kim.
+  journal: Phys. Lett. A
+  volume: '516'
+  pages: '129642'
+  year: '2024'
+  doi: 10.1016/j.physleta.2024.129642
+  field: algorithms
+  home_order: 2
+
+- type: dissertation
+  title: Hybrid Quantum Systems Based on Trapped Ions for Long-Distance Quantum Networks and Phase-Space Topology in the Quantum Rabi Model
+  authors: Kyungmin Lee
+  venue: Ph.D. dissertation · Seoul National University
+  year: '2026'
+  doi: 10.23170/snu.000000198837.11032.0503907
+  field: networks
+  home_order: 1
+  home_title: Heralded remote ion–ion entanglement
+  home_venue: Ph.D. dissertation, Section 3.4

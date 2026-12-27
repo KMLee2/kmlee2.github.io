@@ -1,0 +1,42 @@
+---
+layout: default
+view: home
+title: AMO Physics and Quantum Information Science
+description: Kyungmin Lee, postdoctoral fellow at NextQuantum, Seoul National University. Quantum networks, quantum simulation, trapped-ion hardware, and quantum algorithms.
+---
+<section id="home" aria-label="Home">
+  <div class="intro">
+    <h1>About</h1>
+    {% capture biography %}{% include about.md %}{% endcapture %}
+    {{ biography | markdownify }}
+  </div>
+  <section class="interests" aria-labelledby="interests">
+    <h2 id="interests">Research Interests</h2>
+    {% capture interests %}{% include research.md %}{% endcapture %}
+    {{ interests | markdownify }}
+  </section>
+  <section aria-labelledby="research">
+    <h2 id="research">Research</h2>
+    {% for field in site.data.fields %}
+      <article class="field" id="{{ field.id | escape }}">
+        <h3>{{ field.title | escape }}</h3>
+        <p>{{ field.description | escape }}</p>
+        {% assign items = site.data.publications | where: 'field', field.id | sort: 'home_order' %}
+        <ul class="cites" aria-label="Work on {{ field.title | escape }}">
+          {% for paper in items %}
+            <li>
+              <details>
+                <summary class="citation">
+                  <span class="papername">{{ paper.home_title | default: paper.title | escape }}</span>
+                  {% capture venue %}{% include venue.html paper=paper %}{% endcapture %}
+                  <span class="publication">{{ paper.home_venue | default: venue | strip | remove: ' · Preprint' }} ({{ paper.year }})</span>
+                </summary>
+                {% include publication-details.html paper=paper full=paper.home_title %}
+              </details>
+            </li>
+          {% endfor %}
+        </ul>
+      </article>
+    {% endfor %}
+  </section>
+</section>
