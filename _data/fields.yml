@@ -1,20 +1,19 @@
-- id: networks
-  title: Quantum Networks and Interfaces
-  description: >-
-    My research focuses on photonic interfaces for scalable quantum networks. I have developed trapped-ion network nodes and demonstrated heralded entanglement between remote ions through two-photon interference. I also work on quantum frequency conversion of ion-emitted photons to extend the reach of these optical links.
-
 - id: simulation
   title: Quantum Simulation and Control
   description: >-
     I combine theoretical modeling and trapped-ion experiments to explore the physics of hybrid spin–boson systems. In particular, my research connects topological phenomena in synthetic Fock-state lattices to the geometry of quantum states in phase space, from theoretical formulation to experimental realization. I also contribute to the development of techniques for controlling and measuring bosonic quantum states.
 
-- id: hardware
-  title: Trapped-Ion Quantum Hardware
+- id: networks
+  title: Quantum Networks and Interfaces
   description: >-
-    My work on trapped-ion hardware focuses on understanding the physical mechanisms that influence ion motion and its control. I have contributed to studies of how light–ion interactions affect the detection of excess micromotion and how metallic shielding in silicon-based ion traps mitigates the effects of semiconductor charging.
+    My research focuses on photonic interfaces for scalable quantum networks. I have developed trapped-ion network nodes and demonstrated heralded entanglement between remote ions through two-photon interference. I also work on quantum frequency conversion of ion-emitted photons to extend the reach of these optical links.
 
 - id: algorithms
   title: Quantum Algorithms and Machine Learning
   description: >-
     I study the computational properties and limitations of variational quantum algorithms, with a particular interest in understanding how quantum machine learning models differ from their classical counterparts. I developed a graphical framework for interpreting parameterized quantum circuits and analyzing their expressive power. My work also encompasses efficient quantum data encoding and hybrid quantum–classical algorithms.
 
+- id: hardware
+  title: Trapped-Ion Quantum Hardware
+  description: >-
+    My work on trapped-ion hardware focuses on understanding the physical mechanisms that influence ion motion and its control. I have contributed to studies of how light–ion interactions affect the detection of excess micromotion and how metallic shielding in silicon-based ion traps mitigates the effects of semiconductor charging.
