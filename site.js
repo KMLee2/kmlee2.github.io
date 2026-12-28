@@ -45,6 +45,15 @@
 
 (() => {
   function track(path, title) {
+    // GoatCounter
+    window.goatcounter?.count?.({
+      path,
+      title,
+      event: true,
+      no_session: true
+    });
+
+    // Umami
     const match = path.match(/^paper-(open|link)-(.+)$/);
     if (!match) {
       window.umami?.track?.(title);
