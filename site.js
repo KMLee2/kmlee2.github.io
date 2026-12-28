@@ -45,11 +45,34 @@
 
 (() => {
   function track(path, title) {
-    window.goatcounter?.count?.({
-      path,
-      title,
-      event: true,
-      no_session: true
+    const match = path.match(/^paper-(open|link)-(.+)$/);
+    if (!match) {
+      window.umami?.track?.(title);
+      return;
+    }
+
+    const [, action, paper] = match;
+    const labels = [
+      ['Observation of a topological', 'QRM defect state'],
+      ['A rigorous hybridization', 'Hybrid VQE'],
+      ['Multimode phonon-number', 'Phonon measurement'],
+      ['Phase-space topology', 'Phase-space topology'],
+      ['Radio-frequency pseudonull', 'RF pseudonull'],
+      ['Efficient quantum frequency', 'QFC'],
+      ['A silicon-based', 'Ion trap shielding'],
+      ['Interpreting variational', 'QML active paths'],
+      ['Optimal qubit mapping', 'MPS encoding'],
+      ['Hybrid Quantum Systems', 'PhD dissertation']
+    ];
+
+    const label = labels.find(([key]) => paper.startsWith(key))?.[1]
+      ?? paper.slice(0, 38);
+
+    const verb = action === 'open' ? 'Open' : 'Link';
+
+    window.umami?.track?.(verb + ' · ' + label, {
+      paper,
+      action
     });
   }
 
